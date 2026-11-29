@@ -4,10 +4,10 @@ import { motion } from 'framer-motion'
 import { MapPin, Share2 } from 'lucide-react'
 
 const MAPS_URL = 'https://maps.app.goo.gl/wGBqrLwrCVe1gepV9'
-const PLACE_NAME = 'FLOWZEN SOLUTIONS'
-const PLACE_SUBTITLE = 'Our office · Tap to open in Google Maps'
+const PLACE_NAME = 'Live location'
+const PLACE_SUBTITLE = 'Tap to open in Google Maps'
 
-const shareText = `📍 ${PLACE_NAME} – Location\n${MAPS_URL}`
+const shareText = `📍 ${PLACE_NAME}\n${MAPS_URL}`
 const WHATSAPP_SHARE_URL = `https://wa.me/?text=${encodeURIComponent(shareText)}`
 
 /** Stylised street-map preview drawn in SVG, so no map API key is needed. */
@@ -84,7 +84,7 @@ export default function LocationCard() {
             target="_blank"
             rel="noopener noreferrer"
             className="block rounded-md overflow-hidden group"
-            aria-label={`Open ${PLACE_NAME} in Google Maps`}
+            aria-label="Open live location in Google Maps"
           >
             <div className="h-[140px] overflow-hidden">
               <div className="w-full h-full transition-transform duration-500 group-hover:scale-105">
