@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Mail, Phone, Linkedin, Calendar, MessageCircle, Send, CheckCircle } from 'lucide-react'
+import LocationCard from './LocationCard'
 
 const contactInfo = [
   {
@@ -198,6 +199,9 @@ export default function ContactSection() {
               <MessageCircle size={18} className="text-green-400" />
               Chat on WhatsApp
             </a>
+
+            {/* WhatsApp-style location card */}
+            <LocationCard />
           </motion.div>
 
           {/* Right — Contact form */}
